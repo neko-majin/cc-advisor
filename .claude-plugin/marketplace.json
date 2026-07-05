@@ -1,0 +1,11 @@
+{
+  "name": "neko-majin",
+  "owner": { "name": "neko-majin" },
+  "plugins": [
+    {
+      "name": "cc-advisor",
+      "source": "./",
+      "description": "リポジトリ診断＆改善提案プラグイン（根拠ID付き・初心者向け出力）"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# ローカルテスト時の生成物（診断成果物はプロジェクト側の .claude/cc-advisor/ に出るが念のため）
+.claude/
+*.bak
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+{
+  "name": "cc-advisor",
+  "version": "0.1.0",
+  "description": "リポジトリを診断して、公式ベストプラクティスを根拠に改善提案する（初心者向け出力）",
+  "author": { "name": "neko-majin" },
+  "repository": "https://github.com/neko-majin/cc-advisor",
+  "license": "MIT",
+  "keywords": ["claude-code", "advisor", "best-practices", "claude-md"]
+}
